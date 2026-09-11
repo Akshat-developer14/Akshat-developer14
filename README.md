@@ -1,41 +1,65 @@
 # Hi there, I'm Akshat Sharma 👋
 
-### Data Science & ML Engineer | GenAI Integrations 
+### Full-Stack & Machine Learning Engineer | GenAI & Next.js Systems
 
-I am a final-year Bachelor of Computer Applications (BCA) student specializing in predictive machine learning pipelines and data science. As a strong plus, I build lightweight, secure Generative AI backend integrations. I am currently actively seeking Data Science and Machine Learning internships in the Chandigarh and Mohali region.
+I architect production-grade machine learning pipelines, agentic GenAI backends (LangGraph, FastAPI), and scalable full-stack web platforms (Next.js). My engineering focus centers on leakage-free statistical modeling, low-latency edge inference, and secure, cost-optimized deployment architectures.
 
----
-
-### 🚀 Core Focus & Skills
-My engineering philosophy prioritizes clean data workflows, leakage-proof preprocessing, and robust deployment architecture over basic sandbox scripts.
-
-*   **Data Science & ML:** Python, Scikit-Learn, XGBoost, CatBoost, Optuna, Pandas, NumPy
-*   **GenAI Backends:** FastAPI, LangChain, Groq API, LLM Agents, Prompt Engineering
-*   **Full-Stack & DB:** Next.js, JavaScript, PostgreSQL, Redis, SQL
-*   **Deployment & Tools:** Vercel, Streamlit Cloud, Git, GitHub, uv 
+📫 **Email:** [akshat.dev.tech@gmail.com](mailto:akshat.dev.tech@gmail.com) | 💼 **LinkedIn:** [linkedin.com/in/akshat-sharma-01b409275](https://linkedin.com/in/akshat-sharma-01b409275)
 
 ---
 
-### 🏆 Featured Projects
-
-**[Traffic Flow Analysis Dashboard](https://github.com/Akshat-developer14/traffic-flow-analysis)**
-*   **Tech:** Python, XGBoost, Scikit-Learn, Streamlit, uv
-*   **Impact:** Engineered a multi-model pipeline predicting urban traffic volume with an R² of 0.955. Prevented data leakage strictly using Scikit-Learn `Pipeline` and `ColumnTransformer` objects, and applied cyclical feature engineering for temporal data.
-
-**[Customer Churn Financial Analysis](https://github.com/Akshat-developer14/Customer-Churn-Financial-Analysis)**
-*   **Tech:** Python, CatBoost, Optuna, Scikit-Learn
-*   **Impact:** Built an end-to-end predictive analytics pipeline to predict customer retention. Handled class imbalance natively with CatBoost and optimized hyperparameters via Optuna across 30 trials (Banking Accuracy: 81.0%, Telecom Accuracy: 77.0%).
-
-**[AI-Powered CSV Data Analyzer](https://github.com/Akshat-developer14/csv-analyzer)**
-*   **Tech:** FastAPI, LangChain, Groq API, Redis, Streamlit
-*   **Impact:** Developed a GenAI data analysis API that automatically generates statistical summaries. Architected secure, temporary session storage using Redis (1-hour TTL) and UUID cookie management without permanent database storage.
-
-**[OpticMark - Smart Attendance System](https://github.com/Akshat-developer14/opticmark-web)**
-*   **Tech:** Next.js, PostgreSQL, Vercel
-*   **Impact:** Deployed a live, zero-hardware attendance platform built entirely in Next.js. Engineered an anti-proxy pipeline combining a 30-meter indoor geofence, 30-second rotating cryptographic QR codes, and real-time facial verification.
+### 💼 What I Build (Freelance & Contract)
+* **Production Web & SaaS Applications:** Complete Next.js & PostgreSQL platforms with edge authentication, RBAC, and zero-hardware verification.
+* **Autonomous GenAI & Agentic Pipelines:** Multi-node cyclical LangGraph workflows, corrective RAG (CRAG), and fast streaming APIs with FastAPI.
+* **Predictive ML & Analytics Dashboards:** Leakage-proof regression/classification pipelines (XGBoost, CatBoost, Optuna) deployed directly as interactive Streamlit apps.
 
 ---
 
-### 📫 Connect With Me
-*   **LinkedIn:** [linkedin.com/in/akshat-sharma-01b409275](https://linkedin.com/in/akshat-sharma-01b409275)
-*   **Email:** akshatsharma140205@gmail.com
+### 🚀 Core Technical Stack
+
+* **Full-Stack & Cloud:** Next.js (App Router), TypeScript, JavaScript, Tailwind CSS, Vercel Serverless, Docker
+* **Backend & Systems:** FastAPI, PostgreSQL (Neon/Supabase), Redis (Session TTL/Caching), SQLAlchemy, REST APIs, JWT Auth
+* **Generative AI & Agents:** LangGraph, LangChain, Corrective RAG (CRAG), Groq API, FAISS, Tavily Search, Prompt Engineering
+* **Machine Learning & NLP:** PyTorch, Scikit-Learn, XGBoost, CatBoost, Optuna, ONNX Runtime, Transformers, Pandas, NumPy
+
+---
+
+### 🏆 Featured Production Projects
+
+#### 🌐 [OpticMark — Production Zero-Hardware Attendance SaaS](https://opticmark.xyz)
+* **Tech:** Next.js, PostgreSQL (Neon Serverless), Edge Middleware, Vercel, Resend, Stripe
+* **Production Architecture:** Deployed full-stack SaaS eliminating biometric hardware by running edge-based facial verification directly inside student mobile browsers using 128-dimensional encodings.
+* **Anti-Proxy Security:** Built a multi-factor anti-spoofing loop combining dynamic 30-second rotating cryptographic QR codes, active PINs, and GPS geofencing.
+* **Multi-Tenant System:** Engineered custom stateless JWT authentication and granular role-based access control (RBAC) across 4 permission tiers.
+* 🔗 **Live URL:** [opticmark.xyz](https://opticmark.xyz) | 📂 **Source:** [github.com/Akshat-developer14/opticmark-web](https://github.com/Akshat-developer14/opticmark-web)
+
+#### 🤖 [Adaptive Multi-Source Agentic Assistant (AWS Architecture)](https://github.com/Akshat-developer14/dual-source-agentic-rag-assistant)
+* **Tech:** LangGraph, FastAPI, Supabase PostgreSQL, Groq API, Tavily Search, Next.js 15
+* **Agentic Routing:** Multi-node cyclical LangGraph workflow executing dynamic query rewriting, multi-path intent routing, and zero-token short-circuiting for chitchat.
+* **Autonomous Fallback & Cost Optimization:** Evaluates initial context density via a dedicated grader node before triggering Tavily web search. Uses tiered model routing (lightweight 20B models for routing/grading, 120B model for final synthesis).
+* **Streaming Engine:** Delivers real-time token streaming via FastAPI Server-Sent Events (SSE) with session state persistence.
+* 📂 **Source:** [github.com/Akshat-developer14/dual-source-agentic-rag-assistant](https://github.com/Akshat-developer14/dual-source-agentic-rag-assistant)
+
+#### 📊 [Predictive Urban Traffic Volume Dashboard](https://github.com/Akshat-developer14/traffic-flow-analysis)
+* **Tech:** Python, XGBoost, Scikit-Learn, Streamlit Cloud, uv
+* **Modeling & Metrics:** Engineered a multi-model regression pipeline achieving an $R^2$ of 0.955 on temporal traffic datasets.
+* **Leakage-Proof Pipeline:** Strict feature separation using Scikit-Learn `Pipeline` and `ColumnTransformer` modules with cyclical sine/cosine temporal transformations.
+* 🔗 **Live Demo:** [traffic-flow-analysis.streamlit.app](https://github.com/Akshat-developer14/traffic-flow-analysis) *(Update with your direct Streamlit link)* | 📂 **Source:** [github.com/Akshat-developer14/traffic-flow-analysis](https://github.com/Akshat-developer14/traffic-flow-analysis)
+
+#### ⚡ [Customer Intent Router: Attention Bi-LSTM vs. DistilBERT](https://github.com/Akshat-developer14/attention-bilstm-intent-router)
+* **Tech:** PyTorch, ONNX Runtime, DistilBERT, Hugging Face Transformers
+* **CPU Inference Acceleration:** Exported a custom PyTorch Bi-LSTM with self-attention to ONNX format, cutting inference latency by **4.3x** (16.89 ms vs. 73.52 ms) with a compact 1.19 MB footprint.
+* **Robustness Evaluation:** Maintained >90% classification accuracy across 27 intents while benchmark testing against a 100-sample adversarial test set.
+* 📂 **Source:** [github.com/Akshat-developer14/attention-bilstm-intent-router](https://github.com/Akshat-developer14/attention-bilstm-intent-router)
+
+#### 📈 [Customer Churn Financial Analytics Pipeline](https://github.com/Akshat-developer14/Customer-Churn-Financial-Analysis)
+* **Tech:** Python, CatBoost, Optuna, Scikit-Learn, Streamlit Cloud
+* **Hyperparameter Optimization:** Built a dual-domain churn classification pipeline running Optuna across 30 trials with native categorical imbalance handling (Banking: 81.0%, Telecom: 77.0%).
+* 🔗 **Live Demo:** [customer-churn.streamlit.app](https://github.com/Akshat-developer14/Customer-Churn-Financial-Analysis) *(Update with your direct Streamlit link)* | 📂 **Source:** [github.com/Akshat-developer14/Customer-Churn-Financial-Analysis](https://github.com/Akshat-developer14/Customer-Churn-Financial-Analysis)
+
+---
+
+### 🛠️ Development & Engineering Principles
+* **Zero Data Leakage:** Preprocessing and encoding transformations are always fitted exclusively on training splits.
+* **Production Over Toy Demos:** Solutions are built with connection pooling, TTL caching (Redis), role guards, and containerized workflows.
+* **Fast Time-to-Value:** Clear documentation, reproducible environments (`uv` / Docker), and immediate cloud deploys.
